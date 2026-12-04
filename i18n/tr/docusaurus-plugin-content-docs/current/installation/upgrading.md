@@ -26,17 +26,17 @@ değişikliklerini beraberinde getirir ve açılışta eksik olanları uygular.
 
 ```yaml title="kustomization.yaml"
 resources:
-  - https://github.com/vurulkan/kubernetes-openconsole//deploy?ref=v2.26.0   # was v2.25.0
+  - https://github.com/vurulkan/kubernetes-openconsole//deploy?ref=v2.27.0   # was v2.26.0
 images:
   - name: ghcr.io/vurulkan/kubernetes-openconsole
-    newTag: "2.26.0"                                                         # was 2.25.0
+    newTag: "2.27.0"                                                         # was 2.26.0
 ```
 
 ```bash
 kubectl diff -k .      # the image tag, plus whatever the release changed in deploy/
 kubectl apply -k .
 kubectl -n kubernetes-openconsole rollout status deploy/kubernetes-openconsole --timeout=5m
-kubectl -n kubernetes-openconsole logs deploy/kubernetes-openconsole | head -3   # "version":"2.26.0"
+kubectl -n kubernetes-openconsole logs deploy/kubernetes-openconsole | head -3   # "version":"2.27.0"
 ```
 
 Oturumlar geçerli kalır; giriş yapmış kullanıcılar sayfayı yenileyip kaldıkları yerden devam eder. `Recreate` ile
@@ -69,6 +69,13 @@ cluster'da `deploy/` ile birlikte gelir; bağlı diğer her cluster'da yeni `rba
    kullanıcılar, ayarlar) kaybolur.
 
 ## Sürüme özel notlar {#version-notes}
+
+### 2.27'ye yükseltme {#upgrading-to-227}
+
+- Veritabanı değişikliği, yeni ortam değişkeni, yeni ClusterRole kuralı ya da API değişikliği yok: yalnızca imaj
+  değişir. Aynı veritabanıyla 2.26'ya geri dönmek çalışır.
+- Bir ConfigMap'in verisini açmak (`GET /api/namespaces/{namespace}/configmaps/{name}/data`) artık denetim loguna
+  `configmap.get` okuması olarak yazılır ([Denetim logu](/administration/audit-log)).
 
 ### 2.26'ya yükseltme {#upgrading-to-226}
 

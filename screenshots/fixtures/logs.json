@@ -1,38 +1,59 @@
 {
- "time": 1795605211392,
+ "time": 1796403692657,
  "sockets": [
   {
-   "path": "/ws/namespaces/shop/pods/storefront-84fc6d7d6c-5gn92/logs",
+   "path": "/ws/namespaces/shop/pods/storefront-84fc6d7d6c-6lvm6/logs",
    "frames": [
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:09.032401513Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":13}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:00:48.558535455Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":13}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:12.030598008Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":14}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:00:51.579024297Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":14}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:15.032086961Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":15}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:00:54.572139186Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":15}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:18.039089335Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":16}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:00:57.582114370Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":16}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:21.040195164Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":17}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:00.580423872Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":17}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:24.041805843Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":18}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:03.582601903Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":18}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:27.042272861Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":19}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:06.584907405Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":19}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:30.046913577Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":20}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:09.585363358Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":20}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:33.044139383Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":21}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:12.589644164Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":21}\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-11-25T11:13:36.045144621Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":22}\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:15.604957090Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":22}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:18.595341584Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":23}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:21.596307911Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":24}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:24.601882793Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":25}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:27.604390757Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":26}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:30.611496120Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":27}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:33.607947986Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":28}\"}\n"
+    },
+    {
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:36.610124509Z\",\"c\":\"storefront\",\"text\":\"{\\\"level\\\":\\\"info\\\",\\\"msg\\\":\\\"GET /products 200\\\",\\\"duration_ms\\\":29}\"}\n"
     }
    ]
   }
