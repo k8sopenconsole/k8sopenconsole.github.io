@@ -46,7 +46,7 @@ cevabın kodunu taşıyan `failed` (`not_found`, `invalid_id`, `weak_password`, 
 olan bir değişiklik de logda olur. İsteğin kendisi hatalı olduğu için reddedilen bir cluster değişikliği (aralık dışı
 replika sayısı, ayrıştırılamayan ya da başka bir nesneyi adlandıran YAML, boş komut, anahtar adı olmadan
 `secret.reveal`) `failed` olur, nedeni `invalid`. Bir nesnenin YAML'ını açmak bir okumadır (`pod.get`, `deployment.get`,
-`configmap.get`, …). Hesap hâlâ parolasını değiştirmek zorunda olduğu için reddedilen bir istek `denied` olur.
+`configmap.get`, …); bir ConfigMap'in **Veri**'sini açmak da öyle (`configmap.get`; 2.27'den beri). Hesap hâlâ parolasını değiştirmek zorunda olduğu için reddedilen bir istek `denied` olur.
 
 Audit'e yazılmayanlar: UI'nin kendiliğinden çektiği listeler (Panel'in 10 saniyelik yenilemesi, komut paletinin ve rol
 düzenleyicisinin arkasındaki namespace listesi; bunlar `X-OpenConsole-Refresh: auto` gönderir. API anahtarıyla bu başlık

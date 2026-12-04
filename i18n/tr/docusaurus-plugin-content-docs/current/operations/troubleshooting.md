@@ -216,6 +216,21 @@ metotla gelen istek `Allow` header'ıyla `405` `method_not_allowed` cevabı alı
 İlk altısı aynı zamanda `denied` denetim olayının `reason`'ıdır. API anahtarları ve agent'lar için ayrıca
 [API'ye genel bakış](/api/overview) sayfasına bakın.
 
+#### Anahtarda `get` ve `reveal` olduğu halde Secret 403 dönüyor {#secret-403-with-get-and-reveal}
+
+Gövdedeki `error` hangi kontrolün reddettiğini söyler (anahtarla, anahtarın izinlerindeki `secrets:get` /
+`secrets:reveal` bunların yalnızca ilkidir):
+
+| `error` | Sebep | Çözüm |
+|---|---|---|
+| `api_access_policy` | sahibinin rolü API anahtarlarına *Güvenli salt okuma* veriyor; bu mod ConfigMap ve Secret'ları hiç kapsamaz, ya da politika anahtar oluşturulduktan sonra daraltıldı | rolün API erişimini (ya da kullanıcının istisnasını) *Rolün tüm yetkileri* yapın ([API erişim politikası](/administration/api-access-policy)) |
+| `forbidden` | sahibinin izni isteğinkinden başka bir cluster ya da namespace'te (`X-OpenConsole-Cluster`, yoldaki namespace) | izni orada verin, ya da iznin adlandırdığı cluster ve namespace'i çağırın |
+| `feature_disabled` | `FEATURE_SECRETS` ya da `FEATURE_SECRET_REVEAL` `false` | operatörün herkes için seçimi, yöneticiler dahil |
+| `cluster_forbidden` | OpenConsole'un cluster'daki kendi hesabı Secret okuyamıyor: secrets kuralı yorum satırı olan `rbac-readonly.yaml` ile bağlanmış | [salt okuma modu](/installation/connect-cluster#full-or-read-only) |
+
+Var olmayan bir anahtarın reveal'ı, iki izin de geçince `404` `not_found` (`key not found`) döner: bir değer görmeden
+anahtarın reveal yapabildiğini hızlıca denemenin yolu.
+
 ### Diğer cevaplar {#other-answers}
 
 | Cevap | Anlamı |
