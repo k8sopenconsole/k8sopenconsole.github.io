@@ -18,6 +18,7 @@ Ayrıntı paneli sağda açılır; `Esc` kapatır.
 
 - **Özet**: durum, hazır container'lar, restart sayısı, node, pod IP, QoS sınıfı ve sahibi (iş yüküne bir link).
 - **Container'lar**: imaj, durum, request ve limit'ler, probe'lar, kullanım ve açıklamasıyla son çıkış kodu.
+  Altlarında container'ın [ortam değişkenleri ve mount'ları](#environment-and-mounts).
 - **Restart geçmişi**, **Kaynak kullanımı** (1h / 6h / 24h, Prometheus ile daha fazlası), **Condition'lar**
   ve **Olaylar**; uyarılar en üstte.
 - Altta, izinlerinizin elverdiği düğmeler: **YAML**, **Önceki loglar**, **Shell**, **Loglar**.
@@ -32,7 +33,27 @@ Ayrıntı paneli sağda açılır; `Esc` kapatır.
 - **Pod'lar**: her biri node, restart sayısı ve durumuyla; açmak için birine tıklayın.
 - Pod'larının **Restart geçmişi**; yerine yenisini koyduğu pod'lar da dahil.
 - Deployment ayrıca **revizyonlarını** imajları ve restart zamanlarıyla listeler (salt okuma; rollback yok).
+- Pod template'inin **Container'ları** (init container'lar da), her biri [ortam değişkenleri ve
+  mount'larıyla](#environment-and-mounts).
 - İzinlerinizin elverdiği düğmeler: **YAML**, **Ölçekle**, **Yeniden başlat**, **Loglar** (tüm pod'lar birlikte).
+
+## Ortam değişkenleri ve mount'lar {/* #environment-and-mounts */}
+
+Her container yapılandırmasının nereden geldiğini adlarıyla listeler; ConfigMap ya da Secret'tan gelen bir değer
+burada hiç gösterilmez.
+
+- **Ortam değişkenleri**: her değişken kaynağıyla: `ConfigMap app-cfg / db.host`, `Secret db / password`,
+  `fieldRef status.podIP`, `resourceFieldRef limits.memory`, ya da pod spec'inde yazılı bir değer için `sabit`.
+  Sabit değer maskeli (`••••`) gelir; yanındaki göz simgesi gösterir. Değer zaten pod spec'inde var
+  ([YAML görünümü](/user-guide/yaml) gösterir), bu yüzden göstermek yeni bir şey okumaz ve audit'e yazılmaz; maske
+  ekran paylaşımı içindir. `envFrom` satırları bir ConfigMap ya da Secret'ın tamamını, önekiyle birlikte adlandırır.
+- **Mount'lar**: her mount yolu volume'üyle: bir ConfigMap, bir Secret, `PVC data-0`, `emptyDir`, `hostPath …`,
+  `projected (…)`; varsa *salt okunur* ve `subPath`.
+- `configmaps:get` izniniz varsa ConfigMap adı bir linktir: ConfigMap'in verisini panelin üstünde, değişkenin okuduğu
+  anahtara kaydırılmış olarak açar. `secrets:get` izniniz varsa Secret adı bir linktir: Secret'ın anahtar listesini
+  (adlar ve boyutlar) o anahtar işaretli açar; **Göster** yalnızca `secrets:reveal` ile vardır ve gösterdiğiniz her
+  değer audit'e yazılır. `Esc` pencereyi kapatır, panel açık kalır.
+- 10'dan fazla satır *N tane daha* altında katlanır.
 
 ## Olaylar {/* #events */}
 
@@ -47,4 +68,5 @@ sınırlıdır.
   `deployments:scale` / `statefulsets:scale`, YAML değişiklikleri için `<kind>:edit`.
 - Revizyon yok: cluster bağlantısı ReplicaSet'leri okuyamıyor; yöneticinize sorun.
 - Node bir link değil: node'ları yalnızca yöneticiler açabilir.
+- ConfigMap ya da Secret adı düz metin: bu namespace'te `configmaps:get` / `secrets:get` izniniz yok.
 :::

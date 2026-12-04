@@ -62,7 +62,10 @@ expiry policy*.
 
 <Screenshot id="admin-api-keys" alt="Admin → API keys: alice's keys ci-smoke-test and claude-code with prefix, permissions, last use and expiry; filters for owner, status, includes exec, Admin API and outside the expiry policy; Export CSV" />
 
-Owner, name, prefix (never the secret), permissions, last use and address, expiry and status. Filter by owner, status,
+Owner, name, prefix (never the secret), clusters (by name, in the [cluster order](/administration/clusters#the-order-of-the-clusters); *All*
+for every cluster), permissions, last use and address, expiry and status. Click a row (or `Enter`) for the key's
+details: note, creation date, clusters, namespaces and every permission by resource, exec / edit / reveal marked
+red. Filter by owner, status,
 *Includes exec*, *Admin API*, *Outside the expiry policy*. **Revoke** with an optional reason (audited as
 `api_key.revoke` with `by_admin`, `owner`, `comment`); **Export CSV**. An admin can't edit someone else's key. These
 screens work with a web session only, never with a key.

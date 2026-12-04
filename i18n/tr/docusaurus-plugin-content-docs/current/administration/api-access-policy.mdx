@@ -64,7 +64,10 @@ düşürmek mevcut anahtarlara dokunmaz, böylece agent'lar habersiz kesilmez; b
 
 <Screenshot id="admin-api-keys" alt="Yönetim → API anahtarları: alice'in ci-smoke-test ve claude-code anahtarları; önek, izinler, son kullanım ve bitiş; sahip, durum, exec içeren, Admin API ve süre politikası dışında filtreleri; CSV olarak dışa aktar" />
 
-Sahip, ad, önek (secret asla gösterilmez), izinler, son kullanım ve adres, bitiş ve durum. Sahibe, duruma, *Exec
+Sahip, ad, önek (secret asla gösterilmez), cluster'lar (adlarıyla, [cluster sırasıyla](/administration/clusters#the-order-of-the-clusters);
+tüm cluster'lar için *Tümü*), izinler, son kullanım ve adres, bitiş ve durum. Anahtarın ayrıntıları için bir satıra
+tıklayın (ya da `Enter`): not, oluşturulma tarihi, cluster'lar, namespace'ler ve kaynağa göre her izin; exec / edit /
+reveal kırmızı. Sahibe, duruma, *Exec
 içeren*, *Admin API* ve *Süre politikası dışında* seçeneklerine göre filtreleyebilirsiniz. **İptal et** isteğe bağlı
 bir gerekçe alır (`by_admin`, `owner`, `comment` ile `api_key.revoke` olarak audit'e yazılır); **CSV olarak dışa
 aktar**. Yönetici başkasının anahtarını düzenleyemez. Bu ekranlar yalnızca web oturumuyla çalışır, anahtarla asla.

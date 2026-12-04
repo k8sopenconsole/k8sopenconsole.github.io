@@ -38,7 +38,7 @@ people. Permissions are per cluster entry.
 ## The order of the clusters {/* #the-order-of-the-clusters */}
 
 The list on Admin → Clusters is the order every cluster list uses: the header switcher, the `c` palette and the
-cluster picker of an API key; a user sees the clusters they have access to in the same order. Drag a row by its
+cluster picker of an API key and the Clusters column of Admin → API keys; a user sees the clusters they have access to in the same order. Drag a row by its
 handle (⠿) to move it, or focus the handle and press ↑ / ↓; each move is saved at once and audited
 (`cluster.update`, name `order`). The default cluster isn't moved to the top: put it where you want it. A new cluster
 goes to the end. (API: `PUT /api/admin/clusters/order` with every cluster id in the new order.)

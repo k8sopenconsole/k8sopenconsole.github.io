@@ -214,6 +214,21 @@ least 8 characters)*. Search this page for the code or the detail. An unknown `/
 The first six are also the `reason` of the `denied` audit event. For API keys and agents, see also
 [API overview](/api/overview).
 
+#### A Secret answers 403 though the key has `get` and `reveal` {#secret-403-with-get-and-reveal}
+
+The body's `error` says which check refused it (with a key, `secrets:get` / `secrets:reveal` in the key's grants is
+only the first of them):
+
+| `error` | Cause | Fix |
+|---|---|---|
+| `api_access_policy` | the owner's role gives API keys *Safe read-only*, which never includes ConfigMaps or Secrets, or the policy was narrowed after the key was made | the role's API access (or the user's override) to *All of the role's permissions* ([API access policy](/administration/api-access-policy)) |
+| `forbidden` | the owner's grant is on another cluster or namespace than the request's (`X-OpenConsole-Cluster`, the path's namespace) | grant it there, or call the cluster and namespace the grant names |
+| `feature_disabled` | `FEATURE_SECRETS` or `FEATURE_SECRET_REVEAL` is `false` | the operator's choice for everyone, admins included |
+| `cluster_forbidden` | OpenConsole's own account on the cluster can't read Secrets: it was connected with `rbac-readonly.yaml`, whose secrets rule is commented out | [read-only mode](/installation/connect-cluster#full-or-read-only) |
+
+A reveal of a key that doesn't exist answers `404` `not_found` (`key not found`) once both permissions pass: a quick
+check that the key may reveal, without seeing a value.
+
 ### Other answers {#other-answers}
 
 | Answer | Meaning |

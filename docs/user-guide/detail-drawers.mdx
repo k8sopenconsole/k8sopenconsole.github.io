@@ -18,6 +18,7 @@ on the right; `Esc` closes it.
 
 - **Summary**: status, ready containers, restarts, node, pod IP, QoS class and owner (a link to the workload).
 - **Containers**: image, state, requests and limits, probes, usage, and the last exit code with an explanation.
+  Under them, the container's [environment and mounts](#environment-and-mounts).
 - **Restart history**, **Resource usage** (1 h / 6 h / 24 h, more with Prometheus), **Conditions** and **Events**,
   warnings first.
 - Buttons at the bottom, as your permissions allow: **YAML**, **Previous logs**, **Shell**, **Logs**.
@@ -32,7 +33,27 @@ on the right; `Esc` closes it.
 - **Pods**: each with node, restarts and status; click one to open it.
 - **Restart history** of its pods, including pods it has already replaced.
 - A Deployment also lists its **revisions** with their image and restart time (read only; there is no rollback).
+- **Containers** of its pod template (init containers too), each with its [environment and
+  mounts](#environment-and-mounts).
 - Buttons, as your permissions allow: **YAML**, **Scale**, **Restart**, **Logs** (all pods together).
+
+## Environment and mounts {/* #environment-and-mounts */}
+
+Each container lists where its configuration comes from, by name; a value from a ConfigMap or Secret is never shown
+here.
+
+- **Environment**: every variable with its source: `ConfigMap app-cfg / db.host`, `Secret db / password`,
+  `fieldRef status.podIP`, `resourceFieldRef limits.memory`, or `literal` for a value written in the pod spec.
+  A literal value starts masked (`••••`); the eye next to it shows it. It is in the pod spec already (the
+  [YAML view](/user-guide/yaml) shows it), so showing it reads nothing new and is not audited; the mask is for a
+  shared screen. `envFrom` rows name a whole ConfigMap or Secret, with its prefix.
+- **Mounts**: every mount path with its volume: a ConfigMap, a Secret, `PVC data-0`, `emptyDir`, `hostPath …`,
+  `projected (…)`; *read-only* and `subPath` where set.
+- A ConfigMap name is a link when you hold `configmaps:get`: it opens the ConfigMap's data over the drawer, scrolled
+  to the key the variable reads. A Secret name is a link when you hold `secrets:get`: it opens the Secret's key list
+  (names and sizes), the key marked; **Show** is there only with `secrets:reveal`, and every value you show is
+  audited. `Esc` closes the dialog and leaves the drawer open.
+- More than 10 rows fold behind *N more*.
 
 ## Events {/* #events */}
 
@@ -46,4 +67,5 @@ They come from the same stream as [Live Events](/user-guide/views-and-events#liv
   `deployments:scale` / `statefulsets:scale`, `<kind>:edit` for YAML changes.
 - No revisions: the cluster connection can't read ReplicaSets; ask your admin.
 - The node is not a link: only admins can open nodes.
+- A ConfigMap or Secret name is plain text: you lack `configmaps:get` / `secrets:get` in this namespace.
 :::
