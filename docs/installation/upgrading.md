@@ -26,17 +26,17 @@ Change the version in both places of your `kustomization.yaml` and apply it:
 
 ```yaml title="kustomization.yaml"
 resources:
-  - https://github.com/vurulkan/kubernetes-openconsole//deploy?ref=v2.27.0   # was v2.26.0
+  - https://github.com/vurulkan/kubernetes-openconsole//deploy?ref=v2.27.1   # was v2.26.0
 images:
   - name: ghcr.io/vurulkan/kubernetes-openconsole
-    newTag: "2.27.0"                                                         # was 2.26.0
+    newTag: "2.27.1"                                                         # was 2.26.0
 ```
 
 ```bash
 kubectl diff -k .      # the image tag, plus whatever the release changed in deploy/
 kubectl apply -k .
 kubectl -n kubernetes-openconsole rollout status deploy/kubernetes-openconsole --timeout=5m
-kubectl -n kubernetes-openconsole logs deploy/kubernetes-openconsole | head -3   # "version":"2.27.0"
+kubectl -n kubernetes-openconsole logs deploy/kubernetes-openconsole | head -3   # "version":"2.27.1"
 ```
 
 Sessions stay valid, so signed-in users carry on after a page reload. With `Recreate` the console is unavailable
@@ -75,6 +75,8 @@ cluster OpenConsole runs in; on every other connected cluster apply the new `rba
   Going back to 2.26 works with the same database.
 - Opening a ConfigMap's data (`GET /api/namespaces/{namespace}/configmaps/{name}/data`) is now written to the audit
   log as a `configmap.get` read ([Audit log](/administration/audit-log)).
+- 2.27.1 changes only the UI (dates on chart times, a midnight line): from 2.27.0 replace the image; going back works
+  the same way.
 
 ### Upgrading to 2.26 {#upgrading-to-226}
 
