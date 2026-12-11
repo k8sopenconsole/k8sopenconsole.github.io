@@ -7,7 +7,7 @@ const TR = {
   'Keys': 'Anahtarlar', 'Show': 'Göster', 'Details': 'Ayrıntılar', 'LDAP Configuration': 'LDAP Yapılandırması',
   'Azure AD Configuration': 'Azure AD Yapılandırması', 'Custom date': 'Özel tarih', 'User Base DN (single)': 'Kullanıcı Base DN (tek)',
   'User Filter': 'Kullanıcı filtresi', 'Add permissions': 'İzin ekle', 'Revisions': 'Revizyonlar',
-  'pod.* = all': 'pod.* = hepsi',
+  'pod.* = all': 'pod.* = hepsi', 'Full output': 'Tüm çıktı', 'Find in the output': 'Çıktıda ara',
 };
 let LOCALE = 'en';
 export const setLocale = (locale) => { LOCALE = locale; };
@@ -252,6 +252,20 @@ export const SCENES = [
       await dialog(page).waitFor();
       await page.waitForTimeout(2500);
       await toTop(page);
+    }},
+  {id: 'recording-output', tolerance: 0.05, /* xterm.js draws asynchronously */ as: 'admin', path: '/admin', storage: admin('recordings'), viewport: {width: 1440, height: 1000},
+    run: async (page) => {
+      await page.locator('tbody tr').first().waitFor();
+      await page.locator('tbody tr').first().getByRole('button').first().click();
+      await dialog(page).waitFor();
+      await dialog(page).getByRole('button', {name: L('Full output')}).click();
+      await dialog(page).locator('.xterm-rows').waitFor();
+      await page.waitForTimeout(1000);
+      await page.keyboard.press('Control+f');
+      const find = dialog(page).getByRole('textbox', {name: L('Find in the output')});
+      await find.fill('lib');
+      await find.press('Enter');
+      await page.waitForTimeout(800);
     }},
   {id: 'admin-sessions', as: 'admin', path: '/admin', storage: admin('sessions'),
     run: async (page) => { await row(page, 'alice').waitFor(); }},

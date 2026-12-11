@@ -1,140 +1,119 @@
 {
- "time": 1796403704449,
+ "time": 1796989591836,
  "sockets": [
   {
    "path": "/ws/events",
    "frames": [
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:45.728077695Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:33.139741634Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout.18ee1ba7148ac077\",\"at\":\"2026-12-04T17:01:45Z\",\"reason\":\"ScalingReplicaSet\",\"message\":\"Scaled up replica set checkout-86dfd4f5c9 from 0 to 1\",\"type\":\"Normal\",\"involvedKind\":\"Deployment\",\"involvedName\":\"checkout\",\"count\":1}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:33.26365473Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:45.896092452Z\"}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout.18f03083a02c4919\",\"at\":\"2026-12-11T11:46:33Z\",\"reason\":\"ScalingReplicaSet\",\"message\":\"Scaled up replica set checkout-5b4b6d7877 from 0 to 1\",\"type\":\"Normal\",\"involvedKind\":\"Deployment\",\"involvedName\":\"checkout\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:45.983256657Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:33.413079199Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"added\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:46.017866907Z\"}\n"
+     "s": "{\"verb\":\"added\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:33.459304934Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9.18ee1ba722160405\",\"at\":\"2026-12-04T17:01:46Z\",\"reason\":\"SuccessfulCreate\",\"message\":\"Created pod: checkout-86dfd4f5c9-nvk6p\",\"type\":\"Normal\",\"involvedKind\":\"ReplicaSet\",\"involvedName\":\"checkout-86dfd4f5c9\",\"count\":1}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877.18f03083afd7e349\",\"at\":\"2026-12-11T11:46:33Z\",\"reason\":\"SuccessfulCreate\",\"message\":\"Created pod: checkout-5b4b6d7877-28df4\",\"type\":\"Normal\",\"involvedKind\":\"ReplicaSet\",\"involvedName\":\"checkout-5b4b6d7877\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:46.141186238Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:33.548071629Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba7289aee1a\",\"at\":\"2026-12-04T17:01:46.122001Z\",\"reason\":\"Scheduled\",\"message\":\"Successfully assigned shop/checkout-86dfd4f5c9-nvk6p to k3d-oc-docs-server-0\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":1}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f03083b3bea221\",\"at\":\"2026-12-11T11:46:33.535162Z\",\"reason\":\"Scheduled\",\"message\":\"Successfully assigned shop/checkout-5b4b6d7877-28df4 to k3d-oc-docs-server-0\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:46.290069395Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:33.632004305Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:46.396489503Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:33.679325271Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg.18ee1b9ba1ccd1cb\",\"at\":\"2026-12-04T17:01:46Z\",\"reason\":\"Pulled\",\"message\":\"Container image \\\"busybox:1.36\\\" already present on machine and can be accessed by the pod\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"catalog-5749b58d5b-cd4kg\",\"count\":4}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"catalog-6747c95d8d-phj8c.18f0307a382d01cb\",\"at\":\"2026-12-11T11:46:34Z\",\"reason\":\"BackOff\",\"message\":\"Back-off restarting failed container catalog in pod catalog-6747c95d8d-phj8c_shop(11f26dc0-cfa2-46bb-89ea-eaf86b48a8ce)\",\"type\":\"Warning\",\"involvedKind\":\"Pod\",\"involvedName\":\"catalog-6747c95d8d-phj8c\",\"count\":3}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg\",\"at\":\"2026-12-04T17:01:48.15832999Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"catalog-6747c95d8d-phj8c\",\"at\":\"2026-12-11T11:46:35.003122223Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg.18ee1b9bba400e88\",\"at\":\"2026-12-04T17:01:47Z\",\"reason\":\"Created\",\"message\":\"Container created\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"catalog-5749b58d5b-cd4kg\",\"count\":4}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"catalog\",\"at\":\"2026-12-11T11:46:35.321848907Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg.18ee1b9c3b7501b6\",\"at\":\"2026-12-04T17:01:48Z\",\"reason\":\"Started\",\"message\":\"Container started\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"catalog-5749b58d5b-cd4kg\",\"count\":4}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030845397bccf\",\"at\":\"2026-12-11T11:46:36Z\",\"reason\":\"Pulled\",\"message\":\"Container image \\\"busybox:1.36\\\" already present on machine and can be accessed by the pod\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba7dcef7dba\",\"at\":\"2026-12-04T17:01:49Z\",\"reason\":\"Pulled\",\"message\":\"Container image \\\"busybox:1.36\\\" already present on machine and can be accessed by the pod\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":1}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030845b37b5a2\",\"at\":\"2026-12-11T11:46:36Z\",\"reason\":\"Created\",\"message\":\"Container created\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba7e6c43197\",\"at\":\"2026-12-04T17:01:49Z\",\"reason\":\"Created\",\"message\":\"Container created\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":1}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030846ed9aee8\",\"at\":\"2026-12-11T11:46:36Z\",\"reason\":\"Started\",\"message\":\"Container started\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg\",\"at\":\"2026-12-04T17:01:49.390280813Z\"}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030845397bccf\",\"at\":\"2026-12-11T11:46:37Z\",\"reason\":\"Pulled\",\"message\":\"Container image \\\"busybox:1.36\\\" already present on machine and can be accessed by the pod\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":2}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"catalog\",\"at\":\"2026-12-04T17:01:49.606029393Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:37.601095104Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba808956927\",\"at\":\"2026-12-04T17:01:49Z\",\"reason\":\"Started\",\"message\":\"Container started\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":1}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030845b37b5a2\",\"at\":\"2026-12-11T11:46:37Z\",\"reason\":\"Created\",\"message\":\"Container created\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":2}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:50.555311361Z\"}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030846ed9aee8\",\"at\":\"2026-12-11T11:46:37Z\",\"reason\":\"Started\",\"message\":\"Container started\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":2}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout.18ee1ba83c644e87\",\"at\":\"2026-12-04T17:01:50Z\",\"reason\":\"ScalingReplicaSet\",\"message\":\"Scaled down replica set checkout-b69774745 from 1 to 0\",\"type\":\"Normal\",\"involvedKind\":\"Deployment\",\"involvedName\":\"checkout\",\"count\":1}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:38.881007788Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:50.892272143Z\"}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout.18f03084f9e83056\",\"at\":\"2026-12-11T11:46:39Z\",\"reason\":\"ScalingReplicaSet\",\"message\":\"Scaled down replica set checkout-b69774745 from 1 to 0\",\"type\":\"Normal\",\"involvedKind\":\"Deployment\",\"involvedName\":\"checkout\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mw9xs\",\"at\":\"2026-12-04T17:01:50.971097156Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:39.341889304Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:51.096247323Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mqtb7\",\"at\":\"2026-12-11T11:46:39.34998218Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745.18ee1ba84843e169\",\"at\":\"2026-12-04T17:01:50Z\",\"reason\":\"SuccessfulDelete\",\"message\":\"Deleted pod: checkout-b69774745-mw9xs\",\"type\":\"Normal\",\"involvedKind\":\"ReplicaSet\",\"involvedName\":\"checkout-b69774745\",\"count\":1}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745.18f030850bd9d82a\",\"at\":\"2026-12-11T11:46:39Z\",\"reason\":\"SuccessfulDelete\",\"message\":\"Deleted pod: checkout-b69774745-mqtb7\",\"type\":\"Normal\",\"involvedKind\":\"ReplicaSet\",\"involvedName\":\"checkout-b69774745\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mw9xs\",\"at\":\"2026-12-04T17:01:51.19276386Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:39.722201497Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:51.326441218Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mqtb7\",\"at\":\"2026-12-11T11:46:39.790290286Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg.18ee1b9df855937a\",\"at\":\"2026-12-04T17:01:51Z\",\"reason\":\"BackOff\",\"message\":\"Back-off restarting failed container catalog in pod catalog-5749b58d5b-cd4kg_shop(ff84befb-d44e-48ad-8cde-a2ddb21a4534)\",\"type\":\"Warning\",\"involvedKind\":\"Pod\",\"involvedName\":\"catalog-5749b58d5b-cd4kg\",\"count\":3}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030852dee43b0\",\"at\":\"2026-12-11T11:46:39Z\",\"reason\":\"BackOff\",\"message\":\"Back-off restarting failed container checkout in pod checkout-5b4b6d7877-28df4_shop(1bfb8a58-21ce-46aa-87a5-3926031af63e)\",\"type\":\"Warning\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":1}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"catalog-5749b58d5b-cd4kg\",\"at\":\"2026-12-04T17:01:51.882277549Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:40.02896171Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba7dcef7dba\",\"at\":\"2026-12-04T17:01:51Z\",\"reason\":\"Pulled\",\"message\":\"Container image \\\"busybox:1.36\\\" already present on machine and can be accessed by the pod\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":2}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:40.180023166Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba7e6c43197\",\"at\":\"2026-12-04T17:01:51Z\",\"reason\":\"Created\",\"message\":\"Container created\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":2}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:40.282644253Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:52.608528599Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mqtb7\",\"at\":\"2026-12-11T11:46:40.742869273Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"catalog\",\"at\":\"2026-12-04T17:01:52.749669977Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-11T11:46:40.846870683Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:52.904894392Z\"}\n"
+     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4.18f030852dee43b0\",\"at\":\"2026-12-11T11:46:41Z\",\"reason\":\"BackOff\",\"message\":\"Back-off restarting failed container checkout in pod checkout-5b4b6d7877-28df4_shop(1bfb8a58-21ce-46aa-87a5-3926031af63e)\",\"type\":\"Warning\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-5b4b6d7877-28df4\",\"count\":2}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mw9xs\",\"at\":\"2026-12-04T17:01:52.912248412Z\"}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-5b4b6d7877-28df4\",\"at\":\"2026-12-11T11:46:42.64474359Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba808956927\",\"at\":\"2026-12-04T17:01:52Z\",\"reason\":\"Started\",\"message\":\"Container started\",\"type\":\"Normal\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":2}\n"
+     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mqtb7\",\"at\":\"2026-12-11T11:46:43.098159556Z\"}\n"
     },
     {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Deployment\",\"namespace\":\"shop\",\"name\":\"checkout\",\"at\":\"2026-12-04T17:01:53.116376792Z\"}\n"
-    },
-    {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mw9xs\",\"at\":\"2026-12-04T17:01:53.253630153Z\"}\n"
-    },
-    {
-     "s": "{\"verb\":\"deleted\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mw9xs\",\"at\":\"2026-12-04T17:01:53.33699198Z\"}\n"
-    },
-    {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba902242892\",\"at\":\"2026-12-04T17:01:54Z\",\"reason\":\"BackOff\",\"message\":\"Back-off restarting failed container checkout in pod checkout-86dfd4f5c9-nvk6p_shop(b1048a5e-ba95-46bb-9213-5a6b660eca3c)\",\"type\":\"Warning\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":1}\n"
-    },
-    {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:54.284849375Z\"}\n"
-    },
-    {
-     "s": "{\"verb\":\"event\",\"kind\":\"Event\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p.18ee1ba902242892\",\"at\":\"2026-12-04T17:01:55Z\",\"reason\":\"BackOff\",\"message\":\"Back-off restarting failed container checkout in pod checkout-86dfd4f5c9-nvk6p_shop(b1048a5e-ba95-46bb-9213-5a6b660eca3c)\",\"type\":\"Warning\",\"involvedKind\":\"Pod\",\"involvedName\":\"checkout-86dfd4f5c9-nvk6p\",\"count\":2}\n"
-    },
-    {
-     "s": "{\"verb\":\"updated\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-86dfd4f5c9-nvk6p\",\"at\":\"2026-12-04T17:01:55.141321831Z\"}\n"
-    },
-    {
-     "s": "{\"verb\":\"updated\",\"kind\":\"HorizontalPodAutoscaler\",\"namespace\":\"shop\",\"name\":\"storefront\",\"at\":\"2026-12-04T17:01:57.746538902Z\"}\n"
+     "s": "{\"verb\":\"deleted\",\"kind\":\"Pod\",\"namespace\":\"shop\",\"name\":\"checkout-b69774745-mqtb7\",\"at\":\"2026-12-11T11:46:43.356056004Z\"}\n"
     }
    ]
   }
