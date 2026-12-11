@@ -27,7 +27,7 @@ To pin the exact bytes, use the digest instead of the tag:
 # the digest of a tag, after pulling it
 docker pull ghcr.io/vurulkan/kubernetes-openconsole:2.28.0
 docker inspect --format '{{index .RepoDigests 0}}' ghcr.io/vurulkan/kubernetes-openconsole:2.28.0
-# → ghcr.io/vurulkan/kubernetes-openconsole@sha256:33782ae022c210341e201d8dd9d4eb4986e09d4b38d06bc0541ba163b1216287
+# → ghcr.io/vurulkan/kubernetes-openconsole@sha256:e2e3a856a37398f9e1be6bf32c8a1860cefa0e98b97e2d2b0342e59871663cc9
 
 # or the digest your cluster is running
 kubectl -n kubernetes-openconsole get pod -l app=kubernetes-openconsole \
@@ -37,7 +37,7 @@ kubectl -n kubernetes-openconsole get pod -l app=kubernetes-openconsole \
 ```yaml title="kustomization.yaml"
 images:
   - name: ghcr.io/vurulkan/kubernetes-openconsole
-    digest: sha256:33782ae022c210341e201d8dd9d4eb4986e09d4b38d06bc0541ba163b1216287   # 2.28.0
+    digest: sha256:e2e3a856a37398f9e1be6bf32c8a1860cefa0e98b97e2d2b0342e59871663cc9   # 2.28.0
 ```
 
 ## Provenance and SBOM {#provenance-and-sbom}
