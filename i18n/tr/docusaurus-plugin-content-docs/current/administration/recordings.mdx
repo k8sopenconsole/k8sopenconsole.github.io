@@ -27,6 +27,11 @@ Her pod shell oturumu ve `POST …/pods/{name}/exec` ile çalıştırılan her t
 
 - Kullanıcıya, namespace'e, pod'a, kaynağa (web / API anahtarı, anahtar adı) ve tarih aralığına göre filtreleyin. Tabloda süre, boyut, *Sürüyor* / *Kesildi* rozetleri, API anahtarıyla açılan shell için anahtar adı ve tek bir komut (`POST …/exec`) için *komut* rozeti görünür.
 - ▶ tarayıcı içi oynatıcıyı açar: oynat / duraklat, zaman çizelgesinde ileri geri gitme, 1x / 2x / 4x ve "Boşta geçen süreyi atla" (2 sn'den uzun duraklamaları kısaltır).
+  Oynatıcı yalnızca terminalin ekranını gösterir: yukarı kayıp giden satırlar tutulmaz. **Tüm çıktı** (oynatıcının
+  başlığında, ✕'in yanındaki seçim) oturumun tamamını kaydırılabilir tek bir terminalde gösterir (renkler korunur,
+  metin seçilebilir); sonundan açılır. `⌘F` / `Ctrl+F` üzerinde bir arama kutusu açar (`Enter` sonraki, `Shift+Enter`
+  önceki, `Esc` kapatır). Ona geçmek oynatıcıyı duraklatır; **Oynat** kaldığı yerden devam eder. Tam ekran bir programın (`vim`, `top`) scrollback'i olmadığı için
+  onun yalnızca son ekranı görünür.
 - ⬇ `.cast` dosyasını indirir. Önce, dosyanın secret içerebileceği ve ticket / chat / e-postada paylaşılmaması gerektiği konusunda uyaran bir onay çıkar. Dosya `asciinema` CLI'da da oynar: `asciinema play file.cast`.
 - 🗑 dosyayı ve satırını siler. Oturumu hâlâ süren bir kayıt silinemez.
 
