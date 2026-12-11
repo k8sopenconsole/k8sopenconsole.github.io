@@ -12,7 +12,7 @@ Apple silicon) için yayınlanır; runtime doğru olanı kendisi seçer. İmajla
 
 | Tag | Neyi gösterir | Değişir mi? |
 |---|---|---|
-| `X.Y.Z` (ör. `2.27.1`) | o sürümü | hayır: **production'da bunu kullanın** |
+| `X.Y.Z` (ör. `2.28.0`) | o sürümü | hayır: **production'da bunu kullanın** |
 | `latest` | en yeni sürümü; o sürümün `X.Y.Z` tag'iyle aynı imaj (aynı digest) | evet, her sürümde |
 | `dev-<number>`, `dev-latest` | yayınlanmamış branch'lerin test build'leri | bunları asla production'da çalıştırmayın |
 
@@ -26,9 +26,9 @@ gibi sabitleyin (`images:` → `newTag`). Bire bir aynı byte'ları sabitlemek i
 
 ```bash
 # the digest of a tag, after pulling it
-docker pull ghcr.io/vurulkan/kubernetes-openconsole:2.27.1
-docker inspect --format '{{index .RepoDigests 0}}' ghcr.io/vurulkan/kubernetes-openconsole:2.27.1
-# → ghcr.io/vurulkan/kubernetes-openconsole@sha256:33782ae022c210341e201d8dd9d4eb4986e09d4b38d06bc0541ba163b1216287
+docker pull ghcr.io/vurulkan/kubernetes-openconsole:2.28.0
+docker inspect --format '{{index .RepoDigests 0}}' ghcr.io/vurulkan/kubernetes-openconsole:2.28.0
+# → ghcr.io/vurulkan/kubernetes-openconsole@sha256:e2e3a856a37398f9e1be6bf32c8a1860cefa0e98b97e2d2b0342e59871663cc9
 
 # or the digest your cluster is running
 kubectl -n kubernetes-openconsole get pod -l app=kubernetes-openconsole \
@@ -38,7 +38,7 @@ kubectl -n kubernetes-openconsole get pod -l app=kubernetes-openconsole \
 ```yaml title="kustomization.yaml"
 images:
   - name: ghcr.io/vurulkan/kubernetes-openconsole
-    digest: sha256:33782ae022c210341e201d8dd9d4eb4986e09d4b38d06bc0541ba163b1216287   # 2.27.1
+    digest: sha256:e2e3a856a37398f9e1be6bf32c8a1860cefa0e98b97e2d2b0342e59871663cc9   # 2.28.0
 ```
 
 ## Provenance ve SBOM {#provenance-and-sbom}
@@ -51,16 +51,16 @@ workflow'un ve commit'in build ettiği) ve bir SPDX **SBOM** (imajdaki tüm pake
 
 ```bash
 # Built by this repository's CI workflow (exit code 0 = verified)
-gh attestation verify oci://ghcr.io/vurulkan/kubernetes-openconsole:2.27.1 \
+gh attestation verify oci://ghcr.io/vurulkan/kubernetes-openconsole:2.28.0 \
   --repo vurulkan/kubernetes-openconsole \
   --signer-workflow vurulkan/kubernetes-openconsole/.github/workflows/ci.yml
 echo $?   # in a script nothing may be printed; 0 = verified
 
 # Download the SBOM (SPDX 2.3 JSON)
-gh attestation verify oci://ghcr.io/vurulkan/kubernetes-openconsole:2.27.1 \
+gh attestation verify oci://ghcr.io/vurulkan/kubernetes-openconsole:2.28.0 \
   --repo vurulkan/kubernetes-openconsole \
   --predicate-type https://spdx.dev/Document/v2.3 --format json \
-  --jq '.[0].verificationResult.statement.predicate' > openconsole-2.27.1.spdx.json
+  --jq '.[0].verificationResult.statement.predicate' > openconsole-2.28.0.spdx.json
 ```
 
 Bu repository'nin build etmediği bir imaj, ilk komutta sıfırdan farklı bir exit koduyla başarısız olur. SBOM'u

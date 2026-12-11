@@ -26,17 +26,17 @@ Change the version in both places of your `kustomization.yaml` and apply it:
 
 ```yaml title="kustomization.yaml"
 resources:
-  - https://github.com/vurulkan/kubernetes-openconsole//deploy?ref=v2.27.1   # was v2.26.0
+  - https://github.com/vurulkan/kubernetes-openconsole//deploy?ref=v2.28.0   # was v2.27.1
 images:
   - name: ghcr.io/vurulkan/kubernetes-openconsole
-    newTag: "2.27.1"                                                         # was 2.26.0
+    newTag: "2.28.0"                                                         # was 2.27.1
 ```
 
 ```bash
 kubectl diff -k .      # the image tag, plus whatever the release changed in deploy/
 kubectl apply -k .
 kubectl -n kubernetes-openconsole rollout status deploy/kubernetes-openconsole --timeout=5m
-kubectl -n kubernetes-openconsole logs deploy/kubernetes-openconsole | head -3   # "version":"2.27.1"
+kubectl -n kubernetes-openconsole logs deploy/kubernetes-openconsole | head -3   # "version":"2.28.0"
 ```
 
 Sessions stay valid, so signed-in users carry on after a page reload. With `Recreate` the console is unavailable
@@ -68,6 +68,11 @@ cluster OpenConsole runs in; on every other connected cluster apply the new `rba
    you took before the upgrade. Everything since the backup (audit events, users, settings) is lost.
 
 ## Version notes {#version-notes}
+
+### Upgrading to 2.28 {#upgrading-to-228}
+
+- No database change, no new environment variable, no new ClusterRole rule, no API change: only the image changes.
+  Going back to 2.27 works with the same database.
 
 ### Upgrading to 2.27 {#upgrading-to-227}
 

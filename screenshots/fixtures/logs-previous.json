@@ -1,17 +1,17 @@
 {
- "time": 1796403720875,
+ "time": 1796989707369,
  "sockets": [
   {
-   "path": "/ws/namespaces/shop/pods/catalog-5749b58d5b-cd4kg/logs",
+   "path": "/ws/namespaces/shop/pods/catalog-6747c95d8d-phj8c/logs",
    "frames": [
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:48.742327223Z\",\"c\":\"catalog\",\"text\":\"catalog 3.4.1 starting\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-11T11:47:25.625886916Z\",\"c\":\"catalog\",\"text\":\"catalog 3.4.1 starting\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:48.742893206Z\",\"c\":\"catalog\",\"text\":\"connecting to postgres:5432\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-11T11:47:25.626148926Z\",\"c\":\"catalog\",\"text\":\"connecting to postgres:5432\"}\n"
     },
     {
-     "s": "{\"t\":\"line\",\"ts\":\"2026-12-04T17:01:50.758522817Z\",\"c\":\"catalog\",\"text\":\"error: dial tcp postgres:5432: connection refused\"}\n"
+     "s": "{\"t\":\"line\",\"ts\":\"2026-12-11T11:47:27.627559944Z\",\"c\":\"catalog\",\"text\":\"error: dial tcp postgres:5432: connection refused\"}\n"
     },
     {
      "s": "{\"t\":\"end\",\"reason\":\"container_terminated\",\"retry\":true}\n"
@@ -19,10 +19,10 @@
    ]
   },
   {
-   "path": "/ws/namespaces/shop/pods/catalog-5749b58d5b-cd4kg/logs",
+   "path": "/ws/namespaces/shop/pods/catalog-6747c95d8d-phj8c/logs",
    "frames": [
     {
-     "s": "{\"t\":\"error\",\"reason\":\"previous_unavailable\",\"msg\":\"unable to retrieve container logs for containerd://c60cb2b51ee14b1c44cfc5ca35fc63bfd5bc08c442eb166ed6d0c33c3a44f2fc\"}\n"
+     "s": "{\"t\":\"error\",\"reason\":\"previous_unavailable\",\"msg\":\"unable to retrieve container logs for containerd://fae84b198223d49f0366487990d72c079bb1ed08bee0505f1417556d3828ce7a\"}\n"
     }
    ]
   }

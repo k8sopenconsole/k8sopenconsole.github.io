@@ -1,35 +1,56 @@
 {
- "time": 1796403697108,
+ "time": 1796989583631,
  "sockets": [
   {
-   "path": "/ws/namespaces/shop/pods/storefront-84fc6d7d6c-6lvm6/exec",
+   "path": "/ws/namespaces/shop/pods/storefront-84fc6d7d6c-2j25k/exec",
    "frames": [
     {
      "s": "{\"type\":\"session\",\"idleTimeoutSeconds\":300}"
     },
     {
-     "s": "{\"type\":\"recording\",\"enabled\":true,\"sessionId\":\"0caf73af-e400-446e-a33f-b84bb5cf3bcd\"}"
-    },
-    {
-     "b": "DQpob3N0bmFtZSAmJiBscyAvDQo="
-    },
-    {
-     "b": "cm9vdEBzdG9yZWZyb250LTg0ZmM2ZDdkNmMtNmx2bTY6LyMg"
+     "s": "{\"type\":\"recording\",\"enabled\":true,\"sessionId\":\"77f37caf-36b3-4f39-9d1e-7f24fc3f01ee\"}"
     },
     {
      "b": "DQo="
     },
     {
-     "b": "cm9vdEBzdG9yZWZyb250LTg0ZmM2ZDdkNmMtNmx2bTY6LyMgaG9zdG5hbWUgJiYgbHMgLw0K"
+     "b": "cm9vdEBzdG9yZWZyb250LTg0ZmM2ZDdkNmMtMmoyNWs6LyMgDQo="
     },
     {
-     "b": "c3RvcmVmcm9udC04NGZjNmQ3ZDZjLTZsdm02DQo="
+     "b": "cm9vdEBzdG9yZWZyb250LTg0ZmM2ZDdkNmMtMmoyNWs6LyMg"
+    },
+    {
+     "b": "aG8="
+    },
+    {
+     "b": "cw=="
+    },
+    {
+     "b": "dA=="
+    },
+    {
+     "b": "bmE="
+    },
+    {
+     "b": "bWU="
+    },
+    {
+     "b": "IA=="
+    },
+    {
+     "b": "JiY="
+    },
+    {
+     "b": "IGxzIC8NCg=="
+    },
+    {
+     "b": "c3RvcmVmcm9udC04NGZjNmQ3ZDZjLTJqMjVrDQo="
     },
     {
      "b": "G1sxOzM0bWJpbhtbbSAgICAbWzE7MzRtZGV2G1ttICAgIBtbMTszNG1ldGMbW20gICAgG1sxOzM0bWhvbWUbW20gICAbWzE7MzRtbGliG1ttICAgIBtbMTszNm1saWI2NBtbbSAgG1sxOzM0bXByb2MbW20gICAbWzE7MzRtcm9vdBtbbSAgIBtbMTszNG1zeXMbW20gICAgG1sxOzM0bXRtcBtbbSAgICAbWzE7MzRtdXNyG1ttICAgIBtbMTszNG12YXIbW20NCg=="
     },
     {
-     "b": "cm9vdEBzdG9yZWZyb250LTg0ZmM2ZDdkNmMtNmx2bTY6LyMg"
+     "b": "cm9vdEBzdG9yZWZyb250LTg0ZmM2ZDdkNmMtMmoyNWs6LyMg"
     }
    ]
   }
