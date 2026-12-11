@@ -27,6 +27,11 @@ Every pod shell session, and every single command run through `POST …/pods/{na
 
 - Filter by user, namespace, pod, source (web / API key, key name) and date range. The table shows duration, size, *in progress* / *truncated* badges, the key name for a shell opened with an API key, and a *command* badge for a single command (`POST …/exec`).
 - ▶ opens an in-browser player: play / pause, timeline seek, 1x / 2x / 4x, and "skip idle time" (squeezes pauses longer than 2 s).
+  The player shows the terminal's screen only: lines that scrolled off the top are not kept. **Full output** shows
+  the whole session as one scrollable terminal (colors kept, text selectable), opened at its end, with **Find**
+  (`Enter` next, `Shift+Enter` previous, `⌘F` / `Ctrl+F` jumps to the box). Switching to it pauses the player;
+  **Play** goes on where it stopped. A full-screen program (`vim`, `top`) keeps no scrollback, so only its last
+  screen is there.
 - ⬇ downloads the `.cast` file, after a confirmation that warns the file may contain secrets and must not be shared in tickets / chat / email. It plays in the `asciinema` CLI too: `asciinema play file.cast`.
 - 🗑 deletes the file and its row. A recording whose session is still running can't be deleted.
 
